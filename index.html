@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechShop - Магазин электроники</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">TechShop</div>
+            <button class="burger-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="#home">Главная</a></li>
+                <li><a href="#products">Товары</a></li>
+                <li><a href="#about">О нас</a></li>
+                <li><a href="#contact">Контакты</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="user-btn">👤 Войти</button>
+                <div class="cart-icon">
+                    🛒 <span class="cart-count">0</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Добро пожаловать в TechShop</h1>
+            <p class="hero-subtitle">Лучшая электроника по доступным ценам</p>
+            <button class="btn-primary hero-btn">Смотреть товары</button>
+        </div>
+        <div class="floating-icons">
+            <span class="icon">💻</span>
+            <span class="icon">📱</span>
+            <span class="icon">🎧</span>
+            <span class="icon">⌚</span>
+        </div>
+    </section>
+
+    <section id="products" class="products-section">
+        <div class="container">
+            <h2 class="section-title">Наши товары</h2>
+            <div class="products-grid">
+                <div class="product-card" data-price="999">
+                    <div class="product-image">
+                        <div class="product-badge">-20%</div>
+                        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600" alt="Iphone 12 pro">
+                    </div>
+                    <h3 class="product-name">Iphone 12 Pro</h3>
+                    <p class="product-description">Новейший флагман с камерой 108MP</p>
+                    <div class="product-footer">
+                        <span class="product-price">999$</span>
+                        <button class="btn-add-cart">В корзину</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-price="1299">
+                    <div class="product-image">
+                        <div class="product-badge">Новинка</div>
+                        <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=600" alt="MacBook Pro">
+                    </div>
+                    <h3 class="product-name">MacBook Pro</h3>
+                    <p class="product-description">Мощный процессор, 16GB RAM</p>
+                    <div class="product-footer">
+                        <span class="product-price">1299$</span>
+                        <button class="btn-add-cart">В корзину</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-price="299">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600" alt="AirPods Pro">
+                    </div>
+                    <h3 class="product-name">AirPods Pro</h3>
+                    <p class="product-description">Активное шумоподавление</p>
+                    <div class="product-footer">
+                        <span class="product-price">299$</span>
+                        <button class="btn-add-cart">В корзину</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-price="499">
+                    <div class="product-image">
+                        <div class="product-badge">ХИТ</div>
+                        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600" alt="Samsung Watch Galaxy">
+                    </div>
+                    <h3 class="product-name">Samsung Watch Galaxy</h3>
+                    <p class="product-description">Фитнес-трекер и уведомления</p>
+                    <div class="product-footer">
+                        <span class="product-price">499$</span>
+                        <button class="btn-add-cart">В корзину</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-price="799">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=600" alt="Polaroid">
+                    </div>
+                    <h3 class="product-name">One Stop 2</h3>
+                    <p class="product-description">Профессиональная съемка</p>
+                    <div class="product-footer">
+                        <span class="product-price">799$</span>
+                        <button class="btn-add-cart">В корзину</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-price="199">
+                    <div class="product-image">
+                        <div class="product-badge">-15%</div>
+                        <img src="https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=600" alt="Razer Abyssus">
+                    </div>
+                    <h3 class="product-name">Razer Abyssus</h3>
+                    <p class="product-description">16000 DPI, программируемые кнопки</p>
+                    <div class="product-footer">
+                        <span class="product-price">199$</span>
+                        <button class="btn-add-cart">В корзину</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-title">О нашем магазине</h2>
+            <div class="stats">
+                <div class="stat-item">
+                    <div class="stat-number" data-target="5000">0</div>
+                    <div class="stat-label">Довольных клиентов</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="150">0</div>
+                    <div class="stat-label">Товаров в каталоге</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="99">0</div>
+                    <div class="stat-label">% довольных покупателей</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Свяжитесь с нами</h2>
+            <form class="contact-form">
+                <input type="text" placeholder="Ваше имя" required>
+                <input type="email" placeholder="Email" required>
+                <textarea placeholder="Ваше сообщение" rows="5" required></textarea>
+                <button type="submit" class="btn-primary">Отправить</button>
+            </form>
+        </div>
+    </section>
+
+    <div class="modal-overlay cart-modal-overlay">
+        <div class="modal-cart">
+            <div class="modal-header">
+                <h3>Корзина</h3>
+                <button class="modal-close">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p class="empty-cart">Корзина пуста</p>
+                <div class="cart-items"></div>
+            </div>
+            <div class="modal-footer">
+                <div class="total">Итого: <span class="total-price">0$</span></div>
+                <button class="btn-primary btn-checkout">Оформить заказ</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal-overlay auth-modal-overlay">
+        <div class="modal-auth">
+            <button class="modal-close auth-close">&times;</button>
+            
+            <div class="auth-form login-form active">
+                <h2>Вход</h2>
+                <form id="loginForm">
+                    <div class="form-group">
+                        <input type="email" id="loginEmail" placeholder="Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="password" id="loginPassword" placeholder="Пароль" required>
+                    </div>
+                    <button type="submit" class="btn-primary">Войти</button>
+                </form>
+                <p class="auth-switch">
+                    Нет аккаунта? <a href="#" class="switch-to-register">Зарегистрироваться</a>
+                </p>
+            </div>
+
+            <div class="auth-form register-form">
+                <h2>Регистрация</h2>
+                <form id="registerForm">
+                    <div class="form-group">
+                        <input type="text" id="registerName" placeholder="Имя" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="registerEmail" placeholder="Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="password" id="registerPassword" placeholder="Пароль" minlength="6" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="password" id="registerPasswordConfirm" placeholder="Повторите пароль" minlength="6" required>
+                    </div>
+                    <button type="submit" class="btn-primary">Зарегистрироваться</button>
+                </form>
+                <p class="auth-switch">
+                    Уже есть аккаунт? <a href="#" class="switch-to-login">Войти</a>
+                </p>
+            </div>
+
+            <div class="auth-form user-profile">
+                <div class="profile-avatar">👤</div>
+                <h2 class="profile-name">Имя пользователя</h2>
+                <p class="profile-email">email@example.com</p>
+                <button class="btn-primary btn-logout">Выйти</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="notification"></div>
+
+    <button class="scroll-top">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
